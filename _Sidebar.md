@@ -15,13 +15,14 @@
 
 ## Lebendes Stimmrecht
 
-- [[Grundlagen|Lebendes-Stimmrecht/Grundlagen]]
-- [[Juristische Herleitung|Lebendes-Stimmrecht/Juristische-Herleitung]]
-- [[Pilot-Szenario|Lebendes-Stimmrecht/Pilot-Szenario]]
+- [[Lebendes-Stimmrecht-Grundlagen|Grundlagen]]
+- [[Lebendes-Stimmrecht-Juristische-Herleitung|Juristische Herleitung]]
+- [[Lebendes-Stimmrecht-Pilot-Szenario|Pilot-Szenario]]
 
 ---
 
 ## Lebende Gesundheit (Bonus)
 
-- [[Grundlagen|Lebende-Gesundheit/Grundlagen]]
-- [[Praxis|Lebende-Gesundheit/Praxis]]
+- [[Lebende-Gesundheit-Grundlagen|Grundlagen]]
+- [[Lebende-Gesundheit-Praxis|Praxis]]
+
