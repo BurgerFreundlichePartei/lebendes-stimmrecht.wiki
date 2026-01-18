@@ -15,7 +15,7 @@
 
 ## Lebendes Stimmrecht
 
-- [[Lebendes-Stimmrecht-Grundlagen|Grundlagen]]
+- [[Grundlagen|Lebendes-Stimmrecht-Grundlagen]]
 - [[Lebendes-Stimmrecht-Juristische-Herleitung|Juristische Herleitung]]
 - [[Lebendes-Stimmrecht-Pilot-Szenario|Pilot-Szenario]]
 
