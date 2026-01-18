@@ -1,5 +1,9 @@
 # **Spezifikation: Politisches Profil (PP)**
 
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Systemspezifikation
+
 ## Formale Beschreibung des Speichersystems des lebenden Stimmrechts
 
 **Version 0.1 – Normativ**
@@ -229,3 +233,9 @@ Alle Erweiterungen:
 MÜSSEN mit dieser Spezifikation kompatibel bleiben.
 
 ---
+
+**Zusammenhang im Wiki:**
+
+- [[Whitepaper – Das politische Profil]]
+- [[Architektur – Das politische Profil]]
+- [[Spezifikation – Das politische Profil]]

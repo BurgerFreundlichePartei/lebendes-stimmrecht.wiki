@@ -1,5 +1,9 @@
 # DAS POLITISCHE PROFIL – Konzept-Referenz
 
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Kernarchitektur
+
 ## KERNPRINZIPIEN
 
 ### 1. Standardmäßige Teilnahme (nicht Opt-in!)
@@ -254,3 +258,9 @@ Die Delegation ist:
 - "Demokratie-Betriebssystem" → Das Profil ist das User-Interface
 
 ---
+
+**Zusammenhang im Wiki:**
+
+- [[Whitepaper – Das politische Profil]]
+- [[Architektur – Das politische Profil]]
+- [[Spezifikation – Das politische Profil]]

@@ -1,12 +1,13 @@
 # **Das lebende Stimmrecht**
 
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Grundlage
+
 ## Ein Protokoll für kontinuierliche demokratische Legitimation
 
 ### Whitepaper v1.0
 
-**Status:** Referenz  
-**Kontext:** Wiki – Das lebende Stimmrecht  
-**Rolle:** Grundlage
 ---
 
 ## Abstract
@@ -573,3 +574,9 @@ Sondern:
 Nicht Parteien, nicht Mandate, nicht Perioden.
 
 ---
+
+**Zusammenhang im Wiki:**
+
+- [[Whitepaper – Das politische Profil]]
+- [[Architektur – Das politische Profil]]
+- [[Spezifikation – Das politische Profil]]
