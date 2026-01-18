@@ -79,7 +79,7 @@ kein Parteiprogramm.
 Übertragung der Profil- und Zustandslogik auf den persönlichen Lebens-  
 und Gesundheitsbereich.
 
-- **Grundprinzipien**  
+- **Grundlagen**  
   Konzeptionelle Basis für Selbstbeobachtung, Dokumentation und Entwicklung
 
 ➡️ Eigenständige IP, **methodisch kompatibel** mit dem politischen Profil,  

@@ -1,4 +1,8 @@
-# **Juristische Ableitung des lebenden Stimmrechts**
+# Juristische Ableitung des lebenden Stimmrechts
+
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Juristische Ableitung
 
 ## Verfassungsrechtliche Einordnung und Kompatibilitätsanalyse
 

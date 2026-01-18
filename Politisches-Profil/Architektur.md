@@ -1,4 +1,4 @@
-# DAS POLITISCHE PROFIL – Konzept-Referenz
+# Das politische Profil – Konzept-Referenz
 
 **Status:** Referenz  
 **Kontext:** Wiki – Das lebende Stimmrecht  
@@ -32,8 +32,6 @@
 | **National**      | Bundesrepublik Deutschland               |
 | **Supranational** | Europäische Union                        |
 | **Weltweit**      | Globale Entscheidungen (wenn verbreitet) |
-
-→ Band 3 behandelt die globale Ebene ausführlich
 
 ### 3. Delegation – Maximale Flexibilität
 
@@ -258,9 +256,3 @@ Die Delegation ist:
 - "Demokratie-Betriebssystem" → Das Profil ist das User-Interface
 
 ---
-
-**Zusammenhang im Wiki:**
-
-- [Whitepaper](Whitepaper)
-- [Architektur](Architektur)
-- [Spezifikation](Spezifikation)

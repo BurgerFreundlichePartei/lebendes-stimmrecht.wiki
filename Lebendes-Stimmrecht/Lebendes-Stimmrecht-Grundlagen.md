@@ -1,5 +1,9 @@
 # **Einführungsmodell des lebenden Stimmrechts**
 
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Grundlagen
+
 ## Realistische Implementierung ohne Verfassungsbruch
 
 ---
@@ -142,11 +146,12 @@ Für klar definierte Bereiche kann:
 
 ### Politisch
 
-* freiwillige Nutzung
-* sichtbarer Mehrwert
-* keine Entmachtung, sondern Transparenz
+* keine Nutzungspflicht, sondern Entscheidungsfreiheit
+* aktive Teilnahme, Delegation, Enthaltung oder vollständige Inaktivität sind gleichwertige Zustände
+* sichtbarer Mehrwert durch Transparenz und Selbstbestimmung
+* keine Entmachtung politischer Organe, sondern Nachvollziehbarkeit
 
-📌 Gegner müssen argumentieren, nicht verbieten.
+📌 Kritik erfordert Argumente, nicht Verbote.
 
 ---
 

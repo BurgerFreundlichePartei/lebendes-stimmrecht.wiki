@@ -9,10 +9,6 @@
 Im ersten Artikel ging es um ein Prinzip: Lebende Gesundheit - Gesundheit als gelebter Prozess statt verwalteter
 Zustand.
 
-Kein Medium-Mitglied?
-Hier ist der freie Direkt-Link zum vollständigen Artikel.
-(Falls die App blockiert: „Im Browser öffnen".)
-
 Dieser Text zeigt, wie dieses Prinzip im Alltag Gestalt annimmt - nicht als Ideal, nicht als Ausnahme, sondern als
 nachvollziehbares, wiederholbares Vorgehen eines Menschen, der seinen Körper nicht delegiert, sondern begleitet.
 

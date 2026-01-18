@@ -1,4 +1,8 @@
-# Pilot-Szenario: **Lebendes Stimmrecht auf kommunaler Ebene**
+# Pilot-Szenario: Lebendes Stimmrecht auf kommunaler Ebene
+
+**Status:** Referenz  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Pilot-Szenario
 
 ## Ziel
 

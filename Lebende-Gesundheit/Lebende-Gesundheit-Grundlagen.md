@@ -1,5 +1,9 @@
 # Lebende Gesundheit
 
+**Status:** Referenz (ergänzende Anwendung)  
+**Kontext:** Wiki – Das lebende Stimmrecht  
+**Rolle:** Grundlagen
+
 *So wie Demokratie ohne lebende Stimmen zur Simulation wird, wird Medizin ohne lebende Gesundheit zur Verwaltung.*
 
 ---

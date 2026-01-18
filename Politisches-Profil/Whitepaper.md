@@ -1,4 +1,4 @@
-# **Das lebende Stimmrecht**
+# Das lebende Stimmrecht
 
 **Status:** Referenz  
 **Kontext:** Wiki – Das lebende Stimmrecht  
@@ -6,7 +6,7 @@
 
 ## Ein Protokoll für kontinuierliche demokratische Legitimation
 
-### Whitepaper v1.0
+### Whitepaper
 
 ---
 
@@ -228,7 +228,7 @@ Das System ist:
 * digital skalierbar
 * juristisch adaptierbar
 
-➡️ Technik ist **Austauschbar**, Prinzipien nicht.
+➡️ Technik ist **austauschbar**, Prinzipien nicht.
 
 ---
 
@@ -574,9 +574,3 @@ Sondern:
 Nicht Parteien, nicht Mandate, nicht Perioden.
 
 ---
-
-**Zusammenhang im Wiki:**
-
-- [Whitepaper](Whitepaper)
-- [Architektur](Architektur)
-- [Spezifikation](Spezifikation)
