@@ -4,109 +4,124 @@
 **Kontext:** Wiki – Das lebende Stimmrecht  
 **Rolle:** Kernarchitektur
 
-## KERNPRINZIPIEN
+---
 
-### 1. Standardmäßige Teilnahme (nicht Opt-in!)
+## 1. Kernprinzipien
 
-- Der Bürger nimmt **standardmäßig an jeder Entscheidung teil**
-- Seine Stimme fließt automatisch in alle demokratischen Prozesse ein
-- Er muss sich NICHT jedes Mal aktiv einloggen oder aktivieren
-- Das Profil ist **immer präsent**, immer aktiv
+### 1.1 Existenz und Teilnahme
 
-### 2. Konfigurierbare Einschränkung (Opt-out)
+- Die Stimme **existiert dauerhaft** durch die Existenz der stimmberechtigten Person
+- Sie entsteht nicht durch Wahlteilnahme, Aktivität oder Registrierung
+- Die Stimme ist ein **Grundzustand**, kein Ereignis
+- Politische Passivität führt **nicht** zu Machtverlust
 
-- Wer NICHT an allem teilnehmen will, kann sein Profil **konfigurieren**
+### 1.2 Nutzung und Konfiguration
+
+- Es besteht **keine Nutzungspflicht**
+- Jede Bürgerin und jeder Bürger entscheidet selbst, **ob und wie** das Profil aktiv genutzt wird
+- Aktive Teilnahme, Delegation, Enthaltung oder Inaktivität sind **gleichwertige Zustände**
+- Alle Einstellungen sind **jederzeit änderbar und reversibel**
+
+### 1.3 Konfigurierbare Einschränkung
+
+- Die Nutzung des Profils ist **frei konfigurierbar**
 - Mögliche Einschränkungen:
-    - Nur bestimmte Themen
-    - Nur bestimmte Ebenen (lokal, regional, national, EU, weltweit)
-    - Nur zu bestimmten Zeiten
-    - Nur ab bestimmter Wichtigkeit/Schwelle
-- Einschränkungen sind **jederzeit reversibel**
+  - Nur bestimmte Themen
+  - Nur bestimmte Ebenen (lokal, regional, national, supranational)
+  - Zeitlich begrenzt
+  - Ab bestimmten Relevanz- oder Entscheidungsschwellen
 
-### 2a. Ebenen der Teilnahme
+### 1.4 Ebenen der Teilnahme
 
 | Ebene             | Beispiele                                |
 |-------------------|------------------------------------------|
 | **Lokal**         | Gemeinde, Stadt, Kreis                   |
-| **Regional**      | Bundesland, Kanton                       |
+| **Regional**      | Bundesland, Kanton, Region               |
 | **National**      | Bundesrepublik Deutschland               |
 | **Supranational** | Europäische Union                        |
-| **Weltweit**      | Globale Entscheidungen (wenn verbreitet) |
+| **Global**        | Internationale / globale Entscheidungen  |
 
+---
 
-## 3. Entscheidungsarchitektur des politischen Profils
-
-
+## 2. Entscheidungsarchitektur des politischen Profils
 
 ```
-👤 Bürgerin / Bürger
-        │
-        ▼
+        👤 Bürgerin / Bürger
+                │
+                ▼
 ┌──────────────────────────────────┐
-│        Persönliches politisches   │
-│              Profil              │
-│   (Werte · Haltungen · Ziele)     │
-│   (Regeln · Präferenzen · Status) │
+│     Persönliches politisches     │
+│             Profil               │
+│   (Werte · Haltungen · Ziele)    │
+│  (Regeln · Präferenzen · Status) │
 └──────────────────────────────────┘
-        │
-        ▼
+                │
+                ▼
 ┌──────────────────────────────────┐
-│      Entscheidungsmodus           │
-│  (jederzeit frei wählbar)         │
+│       Entscheidungsmodus         │
+│    (jederzeit frei wählbar)      │
 └──────────────────────────────────┘
-        │
-        ├───────────────────────────────┐
-        │                               │
-        ▼                               ▼
-┌──────────────────────┐     ┌──────────────────────────┐
-│ 🗳️ Aktive Teilnahme  │     │ 🏛️ Delegation             │
-│  Direkte Stimmabgabe │     │  an Partei oder Person   │
-│  durch die Person    │     │  (jederzeit widerrufbar) │
-└──────────────────────┘     └──────────────────────────┘
-        │
-        ▼
+                │
+        ┌───────┴───────┐
+        │               │
+        ▼               ▼
+┌───────────────┐ ┌────────────────────┐
+│ 🗳️ Aktive     │ │ 🏛️ Delegation       │
+│   Teilnahme   │ │   an Partei oder   │
+│   Direkte     │ │   Person           │
+│   Stimmabgabe │ │   (jederzeit       │
+│               │ │    widerrufbar)    │
+└───────────────┘ └────────────────────┘
+                │
+                ▼
 ┌──────────────────────────────────┐
-│ 🤖 Profilbasierte                 │
+│ 🤖 Profilbasierte                │
 │    Entscheidungsvorbereitung     │
-│  (Regeln · Präferenzen ·          │
-│   Delegationen · Kontexte)        │
+│  (Regeln · Präferenzen ·         │
+│   Delegationen · Kontexte)       │
 │                                  │
-│  *keine Fremdentscheidung*        │
+│  *keine Fremdentscheidung*       │
 └──────────────────────────────────┘
-        │
-        ▼
+                │
+                ▼
 ┌──────────────────────────────────┐
 │   Kontinuierliche politische     │
 │   Willensbildung & Rückkopplung  │
-│   (transparent · freiwillig)     │
+│     (transparent · freiwillig)   │
 └──────────────────────────────────┘
-        │
-        ▼
-🌱 Lebendige Demokratie
+                │
+                ▼
+        🌱 Lebendige Demokratie
 ```
+
 **Hinweis:**  
 Alle Entscheidungsmodi bleiben der Bürgerin / dem Bürger vollständig zurechenbar.  
 Automatisierung bedeutet Regelanwendung innerhalb des politischen Profils –  
 keine eigenständige Entscheidung durch KI oder System.
 
-### 3. Delegation – Maximale Flexibilität
+---
 
-- Man kann anderen Personen oder Organisationen **folgen**
-- **Keine Einschränkungen** – alle Kombinationen sind möglich
-- Der Bürger konfiguriert gezielt nach seinen Bedürfnissen
+## 3. Delegation
 
-**Delegationsarten:**
+Delegation ermöglicht politische Teilhabe ohne permanente Eigenaktivität.
+
+- Delegation ist **freiwillig** (nie erzwungen)
+- Delegation ist **jederzeit widerrufbar** (sofort, nicht erst bei der nächsten Wahl)
+- Delegation ist **vollständig transparent** (man sieht, wie der Delegierte abstimmt)
+- Die eigene Entscheidung **überschreibt Delegationen immer**
+
+### 3.1 Delegationsarten
 
 | Art                   | Beschreibung             | Beispiel                                                          |
 |-----------------------|--------------------------|-------------------------------------------------------------------|
-| **Themenspezifisch**  | Nur für bestimmte Themen | "Bei Umwelt folge ich Maria"                                      |
-| **Ebenenspezifisch**  | Nur für bestimmte Ebenen | "Lokal folge ich meinem Nachbarn, national entscheide ich selbst" |
-| **Pauschal**          | Für alles                | "Ich folge meiner Mutter bei allem"                               |
-| **Zeitlich begrenzt** | Nur für einen Zeitraum   | "Für 6 Monate folge ich X"                                        |
-| **Bedingt**           | Mit Ausnahmen            | "Ich folge X, außer bei Thema Y"                                  |
-| **Hybrid**            | Jede Kombination         | "Thema + Ebene + Zeit + Ausnahmen"                                |
+| **Themenspezifisch**  | Nur für bestimmte Themen | „Bei Umwelt folge ich Maria"                                      |
+| **Ebenenspezifisch**  | Nur für bestimmte Ebenen | „Lokal folge ich X, national entscheide ich selbst"               |
+| **Pauschal**          | Für alle Themen          | „Ich folge Person Y bei allem"                                    |
+| **Zeitlich begrenzt** | Für einen Zeitraum       | „Für sechs Monate folge ich Z"                                    |
+| **Bedingt**           | Mit Ausnahmen            | „Ich folge X, außer bei Thema Y"                                  |
+| **Hybrid**            | Kombinationen            | Thema + Ebene + Zeit + Ausnahme                                   |
 
-**An wen kann delegiert werden:**
+### 3.2 Delegationsziele
 
 - Einzelpersonen (Freunde, Familie, Experten)
 - Organisationen (Vereine, NGOs)
@@ -114,147 +129,127 @@ keine eigenständige Entscheidung durch KI oder System.
 - Öffentliche Persönlichkeiten
 - Andere Profile (anonym oder bekannt)
 
-**Kaskadierung:**
+### 3.3 Kaskadierung
 
-- Ja, erlaubt: Man kann an jemanden delegieren, der selbst delegiert
-- Der Bürger kann sehen, wohin seine Stimme letztlich fließt
-- Jederzeit widerrufbar auf jeder Stufe
-
-**Grundprinzip:**
-Die Delegation ist:
-
-- **Freiwillig** (nie erzwungen)
-- **Transparent** (man sieht, wie der Delegierte abstimmt)
-- **Jederzeit widerrufbar** (sofort, nicht erst bei der nächsten Wahl)
-- **Beliebig kombinierbar** (keine Einschränkungen)
-
-### 4. Konfigurationsübernahme
-
-- Man kann die **Konfiguration anderer übernehmen**
-- Beispiele:
-    - Konfiguration der Eltern übernehmen
-    - Konfiguration eines Gleichgesinnten übernehmen
-    - Konfiguration einer Partei/Organisation übernehmen
-- Die Übernahme ist:
-    - **Freiwillig**
-    - **Anpassbar** (man kann Teile ändern)
-    - **Jederzeit beendbar**
-
-### 5. Vorgefertigte Profile
-
-- **Jeder kann Profile anbieten** (meistens Organisationen, aber auch Einzelpersonen)
-- Beispiele von Anbietern:
-    - Parteien (Grüne, SPD, CDU, etc.)
-    - Umweltorganisationen (Greenpeace, BUND, etc.)
-    - Wirtschaftsverbände
-    - Gewerkschaften
-    - Bürgerinitiativen
-    - Influencer, Experten, öffentliche Persönlichkeiten
-    - Jeder engagierte Bürger
-- Der Bürger kann:
-    - Ein vorgefertigtes Profil **komplett übernehmen**
-    - Es als **Startpunkt** nutzen und anpassen
-    - **Mehrere kombinieren** (z.B. Grüne für Umwelt, Gewerkschaft für Arbeit)
-    - Mehrere **zusammenführen** und als eigenes Profil **zum Teilen bereitstellen**
-- So entsteht ein Ökosystem von Profilen:
-    - Organisationen bieten Basis-Profile an
-    - Bürger kombinieren und verbessern sie
-    - Die besten Kombinationen verbreiten sich organisch
-- **Wichtig – Anonymität bleibt gewahrt:**
-    - Die Organisation/Person sieht **nicht**, wer ihr Profil nutzt
-    - Profilnutzung ist nicht nachverfolgbar
+- Delegationen dürfen weiterdelegieren
+- Der vollständige Entscheidungsweg ist **einsehbar**
+- Jede Stufe ist **individuell widerrufbar**
 
 ---
 
-## UNTERSCHIED ZU KLASSISCHER REPRÄSENTATION
+## 4. Konfigurationsübernahme
+
+- Bürger können die **Konfiguration anderer Profile übernehmen**
+- Typische Quellen:
+  - Eltern oder Vertrauenspersonen
+  - Parteien
+  - Organisationen
+- Übernommene Konfigurationen sind:
+  - freiwillig
+  - anpassbar
+  - jederzeit kündbar
+
+---
+
+## 5. Vorgefertigte Profile
+
+- Profile können öffentlich angeboten werden
+- Anbieter können sein:
+  - Parteien
+  - NGOs und Umweltorganisationen
+  - Wirtschaftsverbände und Gewerkschaften
+  - Bürgerinitiativen
+  - Einzelpersonen
+- Bürger können:
+  - Profile vollständig übernehmen
+  - Profile als Startpunkt nutzen und anpassen
+  - mehrere Profile kombinieren
+  - eigene Kombinationen zum Teilen bereitstellen
+
+**Anonymität:**  
+Anbieter sehen **nicht**, wer ihr Profil nutzt. Profilnutzung ist nicht nachverfolgbar.
+
+---
+
+## 6. Unterschied zu klassischer Repräsentation
 
 | Aspekt         | Klassische Wahl                   | Politisches Profil            |
 |----------------|-----------------------------------|-------------------------------|
-| Häufigkeit     | Alle 4 Jahre                      | Permanent                     |
+| Häufigkeit     | Periodisch (alle 4 Jahre)         | Kontinuierlich                |
 | Umfang         | Pauschal (eine Partei für alles)  | Themenspezifisch              |
 | Reversibilität | Keine (bis zur nächsten Wahl)     | Jederzeit                     |
-| Transparenz    | Keine (was macht mein Vertreter?) | Vollständig                   |
+| Transparenz    | Gering                            | Vollständig                   |
 | Delegation     | Erzwungen                         | Freiwillig und konfigurierbar |
 
 ---
 
-## IDENTITÄT & ZUGANG
+## 7. Identität und Zugang
 
-### Wer bekommt ein Profil?
+### 7.1 Wer erhält ein Profil?
 
 - **Volljährige Bürger:** Vollständiges Profil mit allen Rechten
-- **Minderjährige:** Eingeschränktes Profil für Themen, die Kinder und Jugendliche betreffen
-    - Begründung: Sie sind am nächsten an den Problemen und können entsprechend besser entscheiden
-    - Beispiele: Bildung, Jugendeinrichtungen, Spielplätze, digitale Rechte für Jugendliche
+- **Minderjährige:** Eingeschränkte Profile für Themen, die sie direkt betreffen (Bildung, Jugendeinrichtungen, digitale Rechte)
 
-### Was passiert beim Tod?
+### 7.2 Umgang nach dem Tod
 
-- **Konfigurierbar** – der Bürger entscheidet zu Lebzeiten:
-    - Profil archivieren
-    - Profil löschen
-    - Profil veröffentlichen (als historisches Dokument)
-    - An Angehörige übertragen
-    - Andere individuelle Regelungen
+Konfigurierbar – der Bürger entscheidet zu Lebzeiten:
+- Profil archivieren
+- Profil löschen
+- Profil anonymisiert veröffentlichen
+- Profil an Angehörige übertragen
 
 ---
 
-## STIMMGEWICHTUNG
+## 8. Stimmgewichtung
 
-### Grundprinzip: Jede Stimme zählt gleich
-
-- Eine Person = Eine Stimme
-- **Ausnahme durch Delegation:** Wer viele Follower hat, dessen Stimme zählt entsprechend mehr
-    - Beispiel: Maria hat 500 Follower bei Umweltthemen → Ihre Stimme wiegt 501-fach
-    - Das ist keine Privilegierung, sondern das Ergebnis freiwilliger Delegation
-    - Jeder Follower kann jederzeit widerrufen
+- Grundsatz: **Eine Person = eine Stimme**
+- Abweichungen entstehen ausschließlich durch **freiwillige Delegation**
+- Wer viele Delegationen erhält, dessen Stimme wiegt entsprechend mehr
+- Das ist keine Privilegierung, sondern **übertragenes Vertrauen**
+- Jede Delegation ist jederzeit widerrufbar
 
 ---
 
-## KONFLIKTE & ÜBERSCHREIBUNG
-
-### Eigene Meinung vs. Delegation
+## 9. Konflikte und Überschreibung
 
 - **Die eigene Stimme überschreibt immer die Delegation**
 - Wenn man delegiert hat, aber bei einer konkreten Entscheidung anderer Meinung ist:
-    - Man kann die Entscheidung ändern
-    - Man kann sich dagegen entscheiden
-    - Man kann sich enthalten
-- **Das ist ein zentrales Prinzip:** Delegation ist Vertrauen auf Widerruf, keine Entmündigung
+  - Man kann die Entscheidung selbst treffen
+  - Man kann sich enthalten
+- Delegation ist Vertrauen auf Widerruf, keine Entmündigung
 
 ---
 
-## MANIPULATION & SICHERHEIT
+## 10. Manipulation und Sicherheit
 
-### Stimmenkauf
+### 10.1 Stimmenkauf
 
-- **Strikt untersagt** und strafbar
+- Strikt untersagt und strafbar
 - Technische Maßnahmen zur Erschwerung (anonyme Abstimmung, keine Nachweisbarkeit für Dritte)
 
-### Sicherheit der Profile
+### 10.2 Sicherheit der Profile
 
-- **Höchste Sicherheitsstandards** – Hacken darf nicht möglich sein
+- Höchste Sicherheitsstandards
 - Dezentrale Architektur (kein Single Point of Failure)
 - Kryptographische Absicherung
 - Regelmäßige Audits
-- Das System muss so sicher sein, dass Hacking praktisch ausgeschlossen ist
 
 ---
 
-## ZUGANG & BARRIEREFREIHEIT
+## 11. Zugang und Barrierefreiheit
 
-### Menschen ohne Internet/Smartphone
+### 11.1 Alternative Zugangspunkte
 
-- **Alternative Zugangspunkte:**
-    - Rathaus
-    - Bibliotheken
-    - Bürgerzentren
-    - Mobile Einheiten
-    - Telefonische Unterstützung
-- Niemand darf ausgeschlossen werden
+- Rathaus
+- Bibliotheken
+- Bürgerzentren
+- Mobile Einheiten
+- Telefonische Unterstützung
 
-### Barrierefreiheit
+Niemand darf ausgeschlossen werden.
 
-- **Unbedingt erforderlich**
+### 11.2 Barrierefreiheit
+
 - Screenreader-kompatibel
 - Einfache Sprache verfügbar
 - Mehrsprachig
@@ -262,39 +257,34 @@ Die Delegation ist:
 
 ---
 
-## ÜBERGANGSPHASE
+## 12. Übergangsphase
 
-### Koexistenz mit aktuellem System
-
-- Prototyp existiert bereits (GitHub-Projekt)
-- Implementierung nur wenn von Bürgern gewollt
-- Mehrere Übergangsmöglichkeiten denkbar
-- KI kann helfen, die beste Variante zu identifizieren
-- Schrittweise Einführung möglich (erst lokal, dann breiter)
+- Koexistenz mit bestehenden Systemen
+- Implementierung nur bei gesellschaftlicher Akzeptanz
+- Stufenweise Einführung möglich (erst lokal, dann breiter)
 
 ---
 
-## TECHNISCHE GRUNDLAGEN (für Teil II)
+## 13. Technische Grundlagen (Ausblick)
 
 - **Verschlüsselung:** Profil ist standardmäßig verschlüsselt
 - **Anonymität:** Abstimmungsverhalten ist anonym, aber verifizierbar
 - **Zero-Knowledge-Proofs:** Nachweis der Berechtigung ohne Offenlegung
-- **Dezentral:** Kein zentraler Server, kein Single Point of Failure
-- **Blockchain:** Unveränderliche Dokumentation der Entscheidungen
+- **Dezentralität:** Kein zentraler Server, kein Single Point of Failure
 
 ---
 
-## WICHTIGE BEGRIFFE
+## 14. Wichtige Begriffe
 
-- **Folgen:** Themenspezifische Delegation an eine Vertrauensperson
+- **Profil:** Strukturierter politischer Identitätsraum
+- **Delegation:** Übertragung politischer Entscheidungskompetenz
 - **Konfiguration:** Persönliche Einstellungen des Profils
-- **Aktivierung:** NICHT nötig für Teilnahme (Teilnahme ist Default)
-- **Reversibilität:** Jede Entscheidung kann rückgängig gemacht werden
-- **Präsenz:** Dauerhafte Teilnahme, nicht episodisch
+- **Inaktivität:** Bewusster Nicht-Gebrauch ohne Nachteile
+- **Reversibilität:** Jeder Zustand ist rückgängig machbar
 
 ---
 
-## WAS DAS POLITISCHE PROFIL NICHT IST
+## 15. Was das politische Profil nicht ist
 
 - Keine Social-Media-Plattform
 - Kein Überwachungsinstrument
@@ -304,11 +294,11 @@ Die Delegation ist:
 
 ---
 
-## NARRATIVE METAPHERN
+## 16. Narrative Metaphern
 
-- "Der Schalter" → Besser: "Der Dirigent" (orchestriert die eigene Teilnahme)
-- "Lebende Stimme" → Die Stimme ruht nie, sie fließt immer
-- "Politischer Fingerabdruck" → Einzigartig, aber geschützt
-- "Demokratie-Betriebssystem" → Das Profil ist das User-Interface
+- „Der Dirigent" – orchestriert die eigene Teilnahme
+- „Die ruhende Stimme" – ruht nie, fließt immer
+- „Politischer Fingerabdruck" – einzigartig, aber geschützt
+- „Demokratie-Betriebssystem" – das Profil ist das Interface
 
 ---
