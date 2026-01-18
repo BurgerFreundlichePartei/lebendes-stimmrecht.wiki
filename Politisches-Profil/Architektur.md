@@ -33,6 +33,62 @@
 | **Supranational** | Europäische Union                        |
 | **Weltweit**      | Globale Entscheidungen (wenn verbreitet) |
 
+
+## 3. Entscheidungsarchitektur des politischen Profils
+
+
+
+```
+👤 Bürgerin / Bürger
+        │
+        ▼
+┌──────────────────────────────────┐
+│        Persönliches politisches   │
+│              Profil              │
+│   (Werte · Haltungen · Ziele)     │
+│   (Regeln · Präferenzen · Status) │
+└──────────────────────────────────┘
+        │
+        ▼
+┌──────────────────────────────────┐
+│      Entscheidungsmodus           │
+│  (jederzeit frei wählbar)         │
+└──────────────────────────────────┘
+        │
+        ├───────────────────────────────┐
+        │                               │
+        ▼                               ▼
+┌──────────────────────┐     ┌──────────────────────────┐
+│ 🗳️ Aktive Teilnahme  │     │ 🏛️ Delegation             │
+│  Direkte Stimmabgabe │     │  an Partei oder Person   │
+│  durch die Person    │     │  (jederzeit widerrufbar) │
+└──────────────────────┘     └──────────────────────────┘
+        │
+        ▼
+┌──────────────────────────────────┐
+│ 🤖 Profilbasierte                 │
+│    Entscheidungsvorbereitung     │
+│  (Regeln · Präferenzen ·          │
+│   Delegationen · Kontexte)        │
+│                                  │
+│  *keine Fremdentscheidung*        │
+└──────────────────────────────────┘
+        │
+        ▼
+┌──────────────────────────────────┐
+│   Kontinuierliche politische     │
+│   Willensbildung & Rückkopplung  │
+│   (transparent · freiwillig)     │
+└──────────────────────────────────┘
+        │
+        ▼
+🌱 Lebendige Demokratie
+```
+**Hinweis:**  
+Alle Entscheidungsmodi bleiben der Bürgerin / dem Bürger vollständig zurechenbar.  
+Automatisierung bedeutet Regelanwendung innerhalb des politischen Profils –  
+keine eigenständige Entscheidung durch KI oder System.
+
 ### 3. Delegation – Maximale Flexibilität
 
 - Man kann anderen Personen oder Organisationen **folgen**
