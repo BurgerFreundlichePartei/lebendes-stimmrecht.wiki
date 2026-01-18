@@ -21,7 +21,7 @@
 
 ---
 
-## Lebende Gesundheit (Bonus)
+## Lebende Gesundheit 
 
 - [[Grundlagen|Lebende-Gesundheit-Grundlagen]]
 - [[Praxis|Lebende-Gesundheit-Praxis]]
