@@ -577,6 +577,6 @@ Nicht Parteien, nicht Mandate, nicht Perioden.
 
 **Zusammenhang im Wiki:**
 
-- [[Whitepaper – Das politische Profil]]
-- [[Architektur – Das politische Profil]]
-- [[Spezifikation – Das politische Profil]]
+- [Whitepaper](Whitepaper)
+- [Architektur](Architektur)
+- [Spezifikation](Spezifikation)

@@ -261,6 +261,6 @@ Die Delegation ist:
 
 **Zusammenhang im Wiki:**
 
-- [[Whitepaper – Das politische Profil]]
-- [[Architektur – Das politische Profil]]
-- [[Spezifikation – Das politische Profil]]
+- [Whitepaper](Whitepaper)
+- [Architektur](Architektur)
+- [Spezifikation](Spezifikation)

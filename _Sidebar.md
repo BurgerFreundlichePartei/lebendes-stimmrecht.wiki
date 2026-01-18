@@ -1,0 +1,27 @@
+## Das lebende Stimmrecht
+
+- [[Home|Home]]
+- [[Status & Versionierung|Status-und-Versionierung]]
+
+---
+
+## Politisches Profil (Kernarchitektur)
+
+- [[Whitepaper]]
+- [[Architektur]]
+- [[Spezifikation]]
+
+---
+
+## Lebendes Stimmrecht
+
+- [[Grundlagen|Lebendes-Stimmrecht/Grundlagen]]
+- [[Juristische Herleitung|Lebendes-Stimmrecht/Juristische-Herleitung]]
+- [[Pilot-Szenario|Lebendes-Stimmrecht/Pilot-Szenario]]
+
+---
+
+## Lebende Gesundheit (Bonus)
+
+- [[Grundlagen|Lebende-Gesundheit/Grundlagen]]
+- [[Praxis|Lebende-Gesundheit/Praxis]]

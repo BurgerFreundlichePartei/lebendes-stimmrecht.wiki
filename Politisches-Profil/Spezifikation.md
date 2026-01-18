@@ -236,6 +236,6 @@ MÜSSEN mit dieser Spezifikation kompatibel bleiben.
 
 **Zusammenhang im Wiki:**
 
-- [[Whitepaper – Das politische Profil]]
-- [[Architektur – Das politische Profil]]
-- [[Spezifikation – Das politische Profil]]
+- [Whitepaper](Whitepaper)
+- [Architektur](Architektur)
+- [Spezifikation](Spezifikation)
