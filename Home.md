@@ -1,0 +1,126 @@
+# Wiki – Das lebende Stimmrecht
+
+## Referenz zur Architektur einer lebendigen Demokratie
+
+Dieses Wiki dient als **offizielle Referenz** zum System  
+**„Das lebende Stimmrecht“**,  
+basierend auf der Kernarchitektur  
+**„Das politische Profil – Die Architektur der Freiheit“**.
+
+Ergänzend dokumentiert es ausgewählte, anschlussfähige Anwendungen  
+wie **Lebende Gesundheit**.
+
+Es richtet sich an:
+
+- Leser, die die Konzepte vertieft nachvollziehen wollen
+- Fachlich Interessierte (Recht, Politik, Technik)
+- Mitwirkende und Kritiker, die eine belastbare Grundlage suchen
+
+**Ziel ist Klarheit, nicht Überzeugung.**
+
+---
+
+## Geltungsbereich
+
+Dieses Wiki enthält:
+
+- **normative Grundlagen**
+- **konzeptionelle Spezifikationen**
+- **systemische Modelle und Szenarien**
+
+Es enthält **keine**:
+
+- internen Entscheidungsprozesse
+- Retrospektiven oder Arbeitsprotokolle
+- Marketing- oder Kampagnenmaterialien
+
+Alle Inhalte gelten als **Referenzstand**  
+und können versioniert weiterentwickelt werden.
+
+---
+
+## Struktur des Wikis
+
+### 1. Das politische Profil
+
+Die übergeordnete Architektur einer souveränen, digitalen politischen Identität.  
+Sie bildet das Fundament des lebenden Stimmrechts.
+
+- **Whitepaper**  
+  Grundlegende Zielsetzung, Motivation und Einordnung
+- **Architektur**  
+  Struktur, Begriffe, Zustände und Rollen
+- **Spezifikation**  
+  Funktionale Beschreibung des politischen Profils als System
+
+➡️ Dieser Bereich bildet die **Meta-Ebene** aller weiteren Konzepte.
+
+---
+
+### 2. Das lebende Stimmrecht
+
+Anwendung des politischen Profils auf demokratische Entscheidungsprozesse.
+
+- **Grundlagen**  
+  Einführung und Abgrenzung zu bestehenden Modellen
+- **Juristische Herleitung**  
+  Rechtliche Anschlussfähigkeit und Argumentationsrahmen
+- **Pilot-Szenario**  
+  Beispielhafte Anwendung auf kommunaler Ebene  
+  *(Proof-of-Concept, kein Implementierungszwang)*
+
+➡️ Dieser Bereich beschreibt ein **demokratisches System**,  
+kein Parteiprogramm.
+
+---
+
+### 3. Lebende Gesundheit (ergänzende Anwendung)
+
+Übertragung der Profil- und Zustandslogik auf den persönlichen Lebens-  
+und Gesundheitsbereich.
+
+- **Grundprinzipien**  
+  Konzeptionelle Basis für Selbstbeobachtung, Dokumentation und Entwicklung
+
+➡️ Eigenständige IP, **methodisch kompatibel** mit dem politischen Profil,  
+aber **nicht konstitutiv** für das lebende Stimmrecht.
+
+---
+
+## Hinweis zum Umfang
+
+Der Bereich **Lebende Gesundheit** ist als  
+**ergänzende Referenz** aufgenommen.
+
+Er erweitert die Anwendungslogik des politischen Profils,  
+ist jedoch **kein notwendiger Bestandteil**  
+des Systems **„Das lebende Stimmrecht“**.
+
+---
+
+## Status & Versionierung
+
+Dieses Wiki ist **kein abgeschlossenes Werk**,  
+sondern ein stabiler Referenzrahmen.
+
+Änderungen erfolgen:
+
+- versioniert
+- nachvollziehbar
+- ohne rückwirkende Umdeutung älterer Texte
+
+Ein eigener Abschnitt dokumentiert den jeweiligen  
+**Referenz- und Geltungsstatus** der Inhalte.
+
+---
+
+## Einordnung
+
+Dieses Wiki versteht sich als:
+
+- **Grundlage**, nicht als Anleitung
+- **Systembeschreibung**, nicht als Meinung
+- **offenes Referenzwerk**, nicht als geschlossene Ideologie
+
+Leser sind ausdrücklich eingeladen,  
+die Inhalte kritisch zu prüfen.
