@@ -21,7 +21,14 @@
 
 ---
 
-## Lebende Gesundheit 
+## Technische Referenz
+
+- [[Aggregationsmodell]]
+- [[Identitätsverifizierung]]
+
+---
+
+## Lebende Gesundheit
 
 - [[Grundlagen|Lebende-Gesundheit-Grundlagen]]
 - [[Praxis|Lebende-Gesundheit-Praxis]]

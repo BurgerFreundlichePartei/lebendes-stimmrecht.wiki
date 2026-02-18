@@ -13,6 +13,7 @@ Sie dient der Transparenz für Leser, Mitwirkende und Kritiker.
 Alle Inhalte im Wiki fallen in einen der folgenden Status:
 
 ### **Referenz**
+
 - Inhalt gilt als **stabiler Bezugsrahmen**
 - Änderungen erfolgen nur:
     - präzisierend
@@ -20,11 +21,27 @@ Alle Inhalte im Wiki fallen in einen der folgenden Status:
     - klar gekennzeichnet
 - Bereits veröffentlichte Aussagen werden **nicht rückwirkend uminterpretiert**
 
-➡️ Der Großteil dieses Wikis befindet sich in diesem Status.
+Seiten in diesem Status: Whitepaper, Architektur, Spezifikation, Grundlagen, Juristische Herleitung, Lebende
+Gesundheit (Grundlagen, Praxis)
+
+---
+
+### **Spezifikation (Entwurf)**
+
+- Inhalt beschreibt **technisch-konzeptionelle Mechanismen**, die für die Implementierung erforderlich sind
+- Änderungen sind ausdrücklich erwünscht, solange sie:
+    - die Kernprinzipien des Systems nicht verletzen
+    - dokumentiert und begründet erfolgen
+    - mit der bestehenden Referenz (Whitepaper, Architektur, Spezifikation) kompatibel bleiben
+- Entwurfsstatus bedeutet: Der Inhalt ist belastbar formuliert, aber noch nicht durch praktische Erprobung validiert
+- Nach erfolgreicher Pilotierung kann der Status auf **Referenz** angehoben werden
+
+Seiten in diesem Status: Aggregationsmodell, Identitätsverifizierung
 
 ---
 
 ### **Ergänzende Anwendung**
+
 - Inhalte sind **nicht konstitutiv** für das System
 - Sie zeigen:
     - Übertragbarkeit
@@ -32,16 +49,17 @@ Alle Inhalte im Wiki fallen in einen der folgenden Status:
     - praktische Nutzung
 - Änderungen sind zulässig, solange der **Kernansatz erhalten bleibt**
 
-➡️ Beispiel: *Lebende Gesundheit*
+Beispiel: *Lebende Gesundheit*
 
 ---
 
 ### **Szenario / Proof-of-Concept**
+
 - Inhalte dienen der **Veranschaulichung**
 - Kein Implementierungszwang
 - Keine normative Verbindlichkeit
 
-➡️ Beispiel: *Pilot-Szenario auf kommunaler Ebene*
+Beispiel: *Pilot-Szenario auf kommunaler Ebene*
 
 ---
 
@@ -58,19 +76,22 @@ Das bedeutet:
     - öffentlich einsehbar
 - Alte Versionen bleiben über die Git-Historie abrufbar
 
-➡️ Es gibt **keine stillen Umschreibungen**.
+Es gibt **keine stillen Umschreibungen**.
 
 ---
 
 ## Umgang mit Änderungen
 
 ### Zulässige Änderungen
+
 - Klarstellungen
 - Präzisierungen
 - Strukturverbesserungen
 - Ergänzende Beispiele
+- Neue Seiten, sofern sie den bestehenden Referenzrahmen erweitern, nicht ersetzen
 
 ### Nicht zulässig
+
 - Inhaltliche Kehrtwenden ohne explizite Kennzeichnung
 - Nachträgliche Umdeutung früherer Aussagen
 - Vermischung von Referenz- und Kampagneninhalten
@@ -88,6 +109,15 @@ Das Wiki ist:
 Artikel, Bücher oder Vorträge können Inhalte **aufgreifen**,  
 stehen aber **nicht über** dem hier dokumentierten Referenzstand.
 
+### Verhältnis zu den Büchern
+
+Die vier Grundlagentexte (Das lebende Stimmrecht, Die souveräne Zivilisation, Globale Souveränität, Das politische
+Profil) gelten als **geschlossene Werke**. Neue Erkenntnisse fliessen nicht in die Bücher zurück, sondern werden im Wiki
+dokumentiert. Das Wiki ist damit der **lebende Teil** des Systems, die Bücher sind der **historische Bezugsrahmen**.
+
+Technische Referenzseiten (Status: Spezifikation/Entwurf) können in späteren Buchauflagen als Anhänge referenziert
+werden, ohne den bestehenden Text zu verändern.
+
 ---
 
 ## Einordnung
@@ -99,9 +129,23 @@ Dieses Wiki versteht sich als:
 - Grundlage für Diskussion, Kritik und Weiterentwicklung
 
 Nicht als:
+
 - endgültige Wahrheit
 - geschlossene Ideologie
 - taktisches Instrument
+
+---
+
+## Änderungshistorie
+
+| Datum                | Änderung                                                                                                                           | Status                  |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
+| Erstveröffentlichung | Wiki-Grundstruktur: Whitepaper, Architektur, Spezifikation, Grundlagen, Juristische Herleitung, Pilot-Szenario, Lebende Gesundheit | Referenz                |
+| 2026-02-18           | Neue Seite: Aggregationsmodell                                                                                                     | Spezifikation (Entwurf) |
+| 2026-02-18           | Neue Seite: Identitätsverifizierung                                                                                                | Spezifikation (Entwurf) |
+| 2026-02-18           | Neuer Status "Spezifikation (Entwurf)" eingeführt                                                                                  | -                       |
+| 2026-02-18           | Abschnitt "Verhältnis zu den Büchern" ergänzt                                                                                      | -                       |
+| 2026-02-18           | Änderungshistorie eingeführt                                                                                                       | -                       |
 
 ---
 
