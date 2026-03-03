@@ -25,6 +25,9 @@
 
 - [[Aggregationsmodell]]
 - [[Identitätsverifizierung]]
+- [[Informationsarchitektur]]
+- [[Delegationslimits]]
+- [[Operatives Modell]]
 
 ---
 
@@ -32,4 +35,3 @@
 
 - [[Grundlagen|Lebende-Gesundheit-Grundlagen]]
 - [[Praxis|Lebende-Gesundheit-Praxis]]
-

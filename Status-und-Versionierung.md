@@ -1,8 +1,8 @@
 # Status & Versionierung
 
-Diese Seite beschreibt den **Geltungsstatus**, die **Versionierungslogik**  
-und den **Umgang mit Änderungen** im Wiki  
-**„Das lebende Stimmrecht“**.
+Diese Seite beschreibt den **Geltungsstatus**, die **Versionierungslogik**
+und den **Umgang mit Änderungen** im Wiki
+**"Das lebende Stimmrecht"**.
 
 Sie dient der Transparenz für Leser, Mitwirkende und Kritiker.
 
@@ -36,7 +36,8 @@ Gesundheit (Grundlagen, Praxis)
 - Entwurfsstatus bedeutet: Der Inhalt ist belastbar formuliert, aber noch nicht durch praktische Erprobung validiert
 - Nach erfolgreicher Pilotierung kann der Status auf **Referenz** angehoben werden
 
-Seiten in diesem Status: Aggregationsmodell, Identitätsverifizierung
+Seiten in diesem Status: Aggregationsmodell, Identitätsverifizierung, Informationsarchitektur, Delegationslimits,
+Operatives Modell
 
 ---
 
@@ -106,7 +107,7 @@ Das Wiki ist:
 - **keine Marketingplattform**
 - **kein Parteiprogramm**
 
-Artikel, Bücher oder Vorträge können Inhalte **aufgreifen**,  
+Artikel, Bücher oder Vorträge können Inhalte **aufgreifen**,
 stehen aber **nicht über** dem hier dokumentierten Referenzstand.
 
 ### Verhältnis zu den Büchern
@@ -146,11 +147,14 @@ Nicht als:
 | 2026-02-18           | Neuer Status "Spezifikation (Entwurf)" eingeführt                                                                                  | -                       |
 | 2026-02-18           | Abschnitt "Verhältnis zu den Büchern" ergänzt                                                                                      | -                       |
 | 2026-02-18           | Änderungshistorie eingeführt                                                                                                       | -                       |
+| 2026-03-03           | Neue Seite: Informationsarchitektur                                                                                                | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Delegationslimits                                                                                                      | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Operatives Modell                                                                                                      | Spezifikation (Entwurf) |
 
 ---
 
 ## Gültigkeit
 
-Der hier beschriebene Status gilt ab dem Zeitpunkt der Veröffentlichung  
-dieser Seite und für alle bestehenden Wiki-Inhalte,  
+Der hier beschriebene Status gilt ab dem Zeitpunkt der Veröffentlichung
+dieser Seite und für alle bestehenden Wiki-Inhalte,
 sofern auf den jeweiligen Seiten nichts anderes vermerkt ist.

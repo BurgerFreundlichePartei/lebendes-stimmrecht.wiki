@@ -26,20 +26,20 @@
 
 - Die Nutzung des Profils ist **frei konfigurierbar**
 - Mögliche Einschränkungen:
-  - Nur bestimmte Themen
-  - Nur bestimmte Ebenen (lokal, regional, national, supranational)
-  - Zeitlich begrenzt
-  - Ab bestimmten Relevanz- oder Entscheidungsschwellen
+    - Nur bestimmte Themen
+    - Nur bestimmte Ebenen (lokal, regional, national, supranational)
+    - Zeitlich begrenzt
+    - Ab bestimmten Relevanz- oder Entscheidungsschwellen
 
 ### 1.4 Ebenen der Teilnahme
 
-| Ebene             | Beispiele                                |
-|-------------------|------------------------------------------|
-| **Lokal**         | Gemeinde, Stadt, Kreis                   |
-| **Regional**      | Bundesland, Kanton, Region               |
-| **National**      | Bundesrepublik Deutschland               |
-| **Supranational** | Europäische Union                        |
-| **Global**        | Internationale / globale Entscheidungen  |
+| Ebene             | Beispiele                               |
+|-------------------|-----------------------------------------|
+| **Lokal**         | Gemeinde, Stadt, Kreis                  |
+| **Regional**      | Bundesland, Kanton, Region              |
+| **National**      | Bundesrepublik Deutschland              |
+| **Supranational** | Europäische Union                       |
+| **Global**        | Internationale / globale Entscheidungen |
 
 ---
 
@@ -112,14 +112,14 @@ Delegation ermöglicht politische Teilhabe ohne permanente Eigenaktivität.
 
 ### 3.1 Delegationsarten
 
-| Art                   | Beschreibung             | Beispiel                                                          |
-|-----------------------|--------------------------|-------------------------------------------------------------------|
-| **Themenspezifisch**  | Nur für bestimmte Themen | „Bei Umwelt folge ich Maria"                                      |
-| **Ebenenspezifisch**  | Nur für bestimmte Ebenen | „Lokal folge ich X, national entscheide ich selbst"               |
-| **Pauschal**          | Für alle Themen          | „Ich folge Person Y bei allem"                                    |
-| **Zeitlich begrenzt** | Für einen Zeitraum       | „Für sechs Monate folge ich Z"                                    |
-| **Bedingt**           | Mit Ausnahmen            | „Ich folge X, außer bei Thema Y"                                  |
-| **Hybrid**            | Kombinationen            | Thema + Ebene + Zeit + Ausnahme                                   |
+| Art                   | Beschreibung             | Beispiel                                            |
+|-----------------------|--------------------------|-----------------------------------------------------|
+| **Themenspezifisch**  | Nur für bestimmte Themen | „Bei Umwelt folge ich Maria"                        |
+| **Ebenenspezifisch**  | Nur für bestimmte Ebenen | „Lokal folge ich X, national entscheide ich selbst" |
+| **Pauschal**          | Für alle Themen          | „Ich folge Person Y bei allem"                      |
+| **Zeitlich begrenzt** | Für einen Zeitraum       | „Für sechs Monate folge ich Z"                      |
+| **Bedingt**           | Mit Ausnahmen            | „Ich folge X, außer bei Thema Y"                    |
+| **Hybrid**            | Kombinationen            | Thema + Ebene + Zeit + Ausnahme                     |
 
 ### 3.2 Delegationsziele
 
@@ -141,13 +141,13 @@ Delegation ermöglicht politische Teilhabe ohne permanente Eigenaktivität.
 
 - Bürger können die **Konfiguration anderer Profile übernehmen**
 - Typische Quellen:
-  - Eltern oder Vertrauenspersonen
-  - Parteien
-  - Organisationen
+    - Eltern oder Vertrauenspersonen
+    - Parteien
+    - Organisationen
 - Übernommene Konfigurationen sind:
-  - freiwillig
-  - anpassbar
-  - jederzeit kündbar
+    - freiwillig
+    - anpassbar
+    - jederzeit kündbar
 
 ---
 
@@ -155,16 +155,16 @@ Delegation ermöglicht politische Teilhabe ohne permanente Eigenaktivität.
 
 - Profile können öffentlich angeboten werden
 - Anbieter können sein:
-  - Parteien
-  - NGOs und Umweltorganisationen
-  - Wirtschaftsverbände und Gewerkschaften
-  - Bürgerinitiativen
-  - Einzelpersonen
+    - Parteien
+    - NGOs und Umweltorganisationen
+    - Wirtschaftsverbände und Gewerkschaften
+    - Bürgerinitiativen
+    - Einzelpersonen
 - Bürger können:
-  - Profile vollständig übernehmen
-  - Profile als Startpunkt nutzen und anpassen
-  - mehrere Profile kombinieren
-  - eigene Kombinationen zum Teilen bereitstellen
+    - Profile vollständig übernehmen
+    - Profile als Startpunkt nutzen und anpassen
+    - mehrere Profile kombinieren
+    - eigene Kombinationen zum Teilen bereitstellen
 
 **Anonymität:**  
 Anbieter sehen **nicht**, wer ihr Profil nutzt. Profilnutzung ist nicht nachverfolgbar.
@@ -173,13 +173,13 @@ Anbieter sehen **nicht**, wer ihr Profil nutzt. Profilnutzung ist nicht nachverf
 
 ## 6. Unterschied zu klassischer Repräsentation
 
-| Aspekt         | Klassische Wahl                   | Politisches Profil            |
-|----------------|-----------------------------------|-------------------------------|
-| Häufigkeit     | Periodisch (alle 4 Jahre)         | Kontinuierlich                |
-| Umfang         | Pauschal (eine Partei für alles)  | Themenspezifisch              |
-| Reversibilität | Keine (bis zur nächsten Wahl)     | Jederzeit                     |
-| Transparenz    | Gering                            | Vollständig                   |
-| Delegation     | Erzwungen                         | Freiwillig und konfigurierbar |
+| Aspekt         | Klassische Wahl                  | Politisches Profil            |
+|----------------|----------------------------------|-------------------------------|
+| Häufigkeit     | Periodisch (alle 4 Jahre)        | Kontinuierlich                |
+| Umfang         | Pauschal (eine Partei für alles) | Themenspezifisch              |
+| Reversibilität | Keine (bis zur nächsten Wahl)    | Jederzeit                     |
+| Transparenz    | Gering                           | Vollständig                   |
+| Delegation     | Erzwungen                        | Freiwillig und konfigurierbar |
 
 ---
 
@@ -188,11 +188,13 @@ Anbieter sehen **nicht**, wer ihr Profil nutzt. Profilnutzung ist nicht nachverf
 ### 7.1 Wer erhält ein Profil?
 
 - **Volljährige Bürger:** Vollständiges Profil mit allen Rechten
-- **Minderjährige:** Eingeschränkte Profile für Themen, die sie direkt betreffen (Bildung, Jugendeinrichtungen, digitale Rechte)
+- **Minderjährige:** Eingeschränkte Profile für Themen, die sie direkt betreffen (Bildung, Jugendeinrichtungen, digitale
+  Rechte)
 
 ### 7.2 Umgang nach dem Tod
 
 Konfigurierbar – der Bürger entscheidet zu Lebzeiten:
+
 - Profil archivieren
 - Profil löschen
 - Profil anonymisiert veröffentlichen
@@ -214,8 +216,8 @@ Konfigurierbar – der Bürger entscheidet zu Lebzeiten:
 
 - **Die eigene Stimme überschreibt immer die Delegation**
 - Wenn man delegiert hat, aber bei einer konkreten Entscheidung anderer Meinung ist:
-  - Man kann die Entscheidung selbst treffen
-  - Man kann sich enthalten
+    - Man kann die Entscheidung selbst treffen
+    - Man kann sich enthalten
 - Delegation ist Vertrauen auf Widerruf, keine Entmündigung
 
 ---

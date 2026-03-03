@@ -91,6 +91,12 @@ Operative Spezifikationen, die die konzeptionellen Grundlagen in implementierbar
   Wie aus individuellen Profilen kollektive Prioritäten entstehen
 - **Identitätsverifizierung**
   Wie sichergestellt wird, dass eine Person genau ein Profil besitzt
+- **Informationsarchitektur**
+  Wie Bürger informiert werden und wer Entscheidungsvorlagen erstellt
+- **Delegationslimits**
+  Wie verhindert wird, dass Delegation Machtkonzentration reproduziert
+- **Operatives Modell**
+  Wer die Infrastruktur betreibt, finanziert und kontrolliert
 
 ➡️ Dieser Bereich hat den Status **Spezifikation (Entwurf)** und wird durch praktische Erprobung validiert.
 

@@ -166,7 +166,8 @@ Wie sieht es aus, wenn jemand mit seinem medizinischen Profil zum Arzt geht?
 > **Arzt:** „Gerne."
 >
 > **Patient:** „Bei moderater Belastung bleibt mein Puls zwischen 130 und 145. Aber bei hoher Intensität, etwa beim
-> Intervalltraining, steigt er innerhalb von 30 Sekunden auf 170 bis 180. Die Erholung danach dauert etwa 90 Sekunden bis
+> Intervalltraining, steigt er innerhalb von 30 Sekunden auf 170 bis 180. Die Erholung danach dauert etwa 90 Sekunden
+> bis
 > unter 140. Ich habe kein Schwindelgefühl, keinen Brustdruck. Aber ich fühle mich danach erschöpft statt erfrischt. Das
 > Muster ist konsistent über acht Trainingseinheiten."
 >
