@@ -2,12 +2,21 @@
 
 ## Referenz zur Architektur einer lebendigen Demokratie
 
-Dieses Wiki dient als **offizielle Referenz** zum System  
-**„Das lebende Stimmrecht“**,  
-basierend auf der Kernarchitektur  
-**„Das politische Profil – Die Architektur der Freiheit“**.
+Ein Recht, das existiert aber nicht ausgeübt werden kann, ist kein Recht, sondern eine Illusion. Das zeigt sich nicht
+nur in der grossen Politik, sondern im Alltag: Ein Paragraph garantiert dir formal eine Möglichkeit, aber eine Kette von
+Voraussetzungen, Fristen und Abhängigkeiten macht ihn praktisch wertlos. Genau dieses Prinzip bestimmt heute auch das
+Wahlrecht. Du hast formal eine Stimme, aber zwischen dir und einer echten Wirkung steht eine Mauer aus Verfahren,
+Repräsentanten und institutionellen Filtern. Das lebende Stimmrecht setzt genau hier an: Ein Recht ist nur so stark wie
+sein direkter, niedrigschwelliger Zugang. Wer entscheiden darf, muss entscheiden können, ohne Mittelsmann, ohne Mauer.
 
-Ergänzend dokumentiert es ausgewählte, anschlussfähige Anwendungen  
+---
+
+Dieses Wiki dient als **offizielle Referenz** zum System
+**„Das lebende Stimmrecht"**,
+basierend auf der Kernarchitektur
+**„Das politische Profil – Die Architektur der Freiheit"**.
+
+Ergänzend dokumentiert es ausgewählte, anschlussfähige Anwendungen
 wie **Lebende Gesundheit**.
 
 Es richtet sich an:
@@ -34,7 +43,7 @@ Es enthält **keine**:
 - Retrospektiven oder Arbeitsprotokolle
 - Marketing- oder Kampagnenmaterialien
 
-Alle Inhalte gelten als **Referenzstand**  
+Alle Inhalte gelten als **Referenzstand**
 und können versioniert weiterentwickelt werden.
 
 ---
@@ -43,14 +52,14 @@ und können versioniert weiterentwickelt werden.
 
 ### 1. Das politische Profil
 
-Die übergeordnete Architektur einer souveränen, digitalen politischen Identität.  
+Die übergeordnete Architektur einer souveränen, digitalen politischen Identität.
 Sie bildet das Fundament des lebenden Stimmrechts.
 
-- **Whitepaper**  
+- **Whitepaper**
   Grundlegende Zielsetzung, Motivation und Einordnung
-- **Architektur**  
+- **Architektur**
   Struktur, Begriffe, Zustände und Rollen
-- **Spezifikation**  
+- **Spezifikation**
   Funktionale Beschreibung des politischen Profils als System
 
 ➡️ Dieser Bereich bildet die **Meta-Ebene** aller weiteren Konzepte.
@@ -61,46 +70,59 @@ Sie bildet das Fundament des lebenden Stimmrechts.
 
 Anwendung des politischen Profils auf demokratische Entscheidungsprozesse.
 
-- **Grundlagen**  
+- **Grundlagen**
   Einführung und Abgrenzung zu bestehenden Modellen
-- **Juristische Herleitung**  
+- **Juristische Herleitung**
   Rechtliche Anschlussfähigkeit und Argumentationsrahmen
-- **Pilot-Szenario**  
-  Beispielhafte Anwendung auf kommunaler Ebene  
+- **Pilot-Szenario**
+  Beispielhafte Anwendung auf kommunaler Ebene
   *(Proof-of-Concept, kein Implementierungszwang)*
 
-➡️ Dieser Bereich beschreibt ein **demokratisches System**,  
+➡️ Dieser Bereich beschreibt ein **demokratisches System**,
 kein Parteiprogramm.
 
 ---
 
-### 3. Lebende Gesundheit (ergänzende Anwendung)
+### 3. Technische Referenz
 
-Übertragung der Profil- und Zustandslogik auf den persönlichen Lebens-  
+Operative Spezifikationen, die die konzeptionellen Grundlagen in implementierbare Mechanismen übersetzen.
+
+- **Aggregationsmodell**
+  Wie aus individuellen Profilen kollektive Prioritäten entstehen
+- **Identitätsverifizierung**
+  Wie sichergestellt wird, dass eine Person genau ein Profil besitzt
+
+➡️ Dieser Bereich hat den Status **Spezifikation (Entwurf)** und wird durch praktische Erprobung validiert.
+
+---
+
+### 4. Lebende Gesundheit (ergänzende Anwendung)
+
+Übertragung der Profil- und Zustandslogik auf den persönlichen Lebens-
 und Gesundheitsbereich.
 
-- **Grundlagen**  
+- **Grundlagen**
   Konzeptionelle Basis für Selbstbeobachtung, Dokumentation und Entwicklung
 
-➡️ Eigenständige IP, **methodisch kompatibel** mit dem politischen Profil,  
+➡️ Eigenständige IP, **methodisch kompatibel** mit dem politischen Profil,
 aber **nicht konstitutiv** für das lebende Stimmrecht.
 
 ---
 
 ## Hinweis zum Umfang
 
-Der Bereich **Lebende Gesundheit** ist als  
+Der Bereich **Lebende Gesundheit** ist als
 **ergänzende Referenz** aufgenommen.
 
-Er erweitert die Anwendungslogik des politischen Profils,  
-ist jedoch **kein notwendiger Bestandteil**  
-des Systems **„Das lebende Stimmrecht“**.
+Er erweitert die Anwendungslogik des politischen Profils,
+ist jedoch **kein notwendiger Bestandteil**
+des Systems **„Das lebende Stimmrecht"**.
 
 ---
 
 ## Status & Versionierung
 
-Dieses Wiki ist **kein abgeschlossenes Werk**,  
+Dieses Wiki ist **kein abgeschlossenes Werk**,
 sondern ein stabiler Referenzrahmen.
 
 Änderungen erfolgen:
@@ -109,7 +131,7 @@ sondern ein stabiler Referenzrahmen.
 - nachvollziehbar
 - ohne rückwirkende Umdeutung älterer Texte
 
-Ein eigener Abschnitt dokumentiert den jeweiligen  
+Ein eigener Abschnitt dokumentiert den jeweiligen
 **Referenz- und Geltungsstatus** der Inhalte.
 
 ---
@@ -122,5 +144,5 @@ Dieses Wiki versteht sich als:
 - **Systembeschreibung**, nicht als Meinung
 - **offenes Referenzwerk**, nicht als geschlossene Ideologie
 
-Leser sind ausdrücklich eingeladen,  
+Leser sind ausdrücklich eingeladen,
 die Inhalte kritisch zu prüfen.
