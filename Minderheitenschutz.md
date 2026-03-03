@@ -10,194 +10,186 @@
 
 ## 1. Problemstellung
 
-Jedes System, das Macht durch Aggregation von Stimmen erzeugt, steht vor derselben Frage: Was passiert, wenn 60% der
-Bürger etwas wollen, das die Grundrechte der anderen 40% verletzt?
+Die Gap-Analyse der vier Grundlagentexte identifiziert Minderheitenschutz als eine der kritischsten konzeptionellen
+Lücken. Kein Buch und keine bestehende Wiki-Seite adressiert die Frage: Was passiert, wenn eine Mehrheit der aktiven
+Profile eine Entscheidung priorisiert, die Grundrechte einer Minderheit einschränkt?
 
-Die Gap-Analyse identifizierte Minderheitenschutz als eine der kritischsten Lücken. Keiner der vier Grundlagentexte
-adressiert das Thema explizit:
+Das ist kein theoretisches Problem. Die Schweizer Minarettverbotsinitiative (2009) ist das Standardbeispiel: 57,5% der
+Abstimmenden stimmten für ein Bauverbot religiöser Bauten einer Minderheit. Das Ergebnis war formal demokratisch,
+inhaltlich aber ein Grundrechtseingriff.
 
-- **Whitepaper:** Beschreibt "gewichtete, dynamische Zustimmung", aber keine Schutzmechanismen gegen Mehrheitstyrannei.
-- **Spezifikation:** Definiert Aggregation als "transparent, reproduzierbar, zeitaktuell", aber ohne
-  Grundrechtsvorbehalt.
-- **Band 2 (Die souveräne Zivilisation):** Kritisiert Machtkonzentration, bezieht das aber auf Parteien und
-  Institutionen, nicht auf Mehrheiten.
-- **Band 3 (Globale Souveränität):** Beschreibt Souveränität als individuelles Recht, leitet daraus aber keinen
-  expliziten Minderheitenschutz ab.
-
-Das Standardbeispiel: Die Schweizer Minarettabstimmung 2009. 57.5% der Abstimmenden stimmten für ein Verbot, das die
-Religionsfreiheit einer Minderheit einschränkt. Ein reines Aggregationssystem ohne Schutzmechanismus hätte dieses
-Ergebnis als "Bürgerwille" umgesetzt.
+Jedes System, das Macht durch Aggregation von Stimmen erzeugt, muss erklären, wie es solche Szenarien handhabt. Das
+lebende Stimmrecht hat dafür bisher keine Antwort.
 
 ---
 
-## 2. Grundsätze des Minderheitenschutzes
+## 2. Warum Aggregation allein nicht reicht
 
-Jeder Schutzmechanismus im Kontext des lebenden Stimmrechts MUSS folgende Eigenschaften erfüllen:
+Die proportionale Priorisierung (siehe [[Aggregationsmodell]]) hat gegenüber binären Abstimmungen einen strukturellen
+Vorteil: Minderheitenpositionen verschwinden nicht, sondern bleiben als Gewichtsanteil sichtbar. Wenn 15% der Profile
+ein Thema hoch priorisieren, erscheint das im Legitimitätsindex.
 
-- **Vorhersehbarkeit:** Die Regeln stehen fest, bevor eine Priorisierung beginnt. Kein nachträgliches Eingreifen.
-- **Universalität:** Schutz gilt für alle Minderheiten, nicht nur für politisch populäre.
-- **Verhältnismässigkeit:** Schutz darf nicht jede Mehrheitsentscheidung blockieren, sondern nur solche, die Grundrechte
-  berühren.
-- **Transparenz:** Wenn ein Schutzmechanismus greift, ist das öffentlich sichtbar und begründet.
+Aber Sichtbarkeit ist kein Schutz. Auch ein sichtbares 15%-Gewicht kann von einem 60%-Gewicht überstimmt werden, wenn
+das Aggregationsergebnis als Entscheidungsgrundlage dient.
+
+Die Kernfrage lautet: Gibt es Entscheidungen, die auch bei Mehrheitspriorisierung nicht umgesetzt werden dürfen?
 
 ---
 
-## 3. Drei Schutzebenen
+## 3. Drei Schutzmechanismen
 
-Das Modell sieht drei unabhängige, komplementäre Ebenen vor.
+### 3.1 Grundrechtsvorbehalt (Pflicht)
 
-### 3.1 Themensperre: Grundrechtsvorbehalt
+**Prinzip:** Bestimmte Themen sind der Priorisierung entzogen.
 
-**Prinzip:** Bestimmte Themen sind von der Priorisierung ausgeschlossen, weil sie Grundrechte betreffen, die nicht zur
-Disposition stehen.
+Das lebende Stimmrecht operiert innerhalb des Grundgesetzes. Art. 1 Abs. 1 GG ("Die Würde des Menschen ist unantastbar")
+und die Grundrechte (Art. 1-19 GG) bilden eine nicht verhandelbare Grenze. Keine Priorisierung, unabhängig von der
+Beteiligungsquote, darf zu Massnahmen führen, die Grundrechte verletzen.
 
-**Gesperrte Themenkategorien:**
+**Umsetzung im System:**
 
-- Einschränkung der Religionsfreiheit (Art. 4 GG)
-- Einschränkung der Meinungsfreiheit (Art. 5 GG)
-- Diskriminierung nach Herkunft, Geschlecht, Religion, Behinderung (Art. 3 GG)
-- Einschränkung der körperlichen Unversehrtheit (Art. 2 GG)
-- Einschränkung des Asylrechts (Art. 16a GG)
+- Jede Entscheidungsvorlage (siehe [[Informationsarchitektur]]) durchläuft eine Grundrechtsprüfung durch das
+  Redaktionsgremium.
+- Vorlagen, die erkennbar gegen Grundrechte verstossen, werden nicht zur Priorisierung zugelassen.
+- Das Redaktionsgremium dokumentiert die Ablehnung mit Begründung.
+- Gegen die Ablehnung kann Einspruch erhoben werden, über den ein erweitertes Gremium (mit juristischer Kompetenz)
+  entscheidet.
+
+**Beispiele für nicht zugelassene Vorlagen:**
+
+- "Keine Moscheen in unserer Gemeinde" (Verstoss gegen Art. 4 GG, Religionsfreiheit)
+- "Nur deutsche Staatsbürger dürfen im Park joggen" (Verstoss gegen Art. 3 GG, Gleichheitsgrundsatz)
+- "Überwachungskameras in allen Wohnungen" (Verstoss gegen Art. 13 GG, Unverletzlichkeit der Wohnung)
+
+**Grauzone:** Viele kommunale Entscheidungen berühren Grundrechte indirekt. Ein Bürgerhaushalt, der ausschliesslich
+Projekte in wohlhabenden Vierteln priorisiert, verletzt kein Grundrecht, reproduziert aber strukturelle Ungleichheit.
+Der Grundrechtsvorbehalt schützt vor offensichtlichen Verstössen, nicht vor subtiler Diskriminierung.
+
+### 3.2 Qualifizierte Mehrheiten für sensible Themen (empfohlen)
+
+**Prinzip:** Für Themen, die Minderheiten besonders betreffen, reicht eine einfache Priorisierungsmehrheit nicht aus.
 
 **Mechanismus:**
 
-- Das Redaktionsgremium (siehe [[Informationsarchitektur]]) prüft jede Entscheidungsvorlage auf Grundrechtsrelevanz.
-- Vorlagen, die gesperrte Themenkategorien berühren, werden nicht zur Priorisierung zugelassen.
-- Die Ablehnung wird öffentlich begründet.
-- Einspruch ist möglich (an den Gemeinderat im Pilot).
+Das Redaktionsgremium kann eine Vorlage als "grundrechtssensibel" einstufen. In diesem Fall gelten erhöhte
+Anforderungen:
 
-**Grenzen:**
+| Kategorie                      | Anforderung                                                  |
+|--------------------------------|--------------------------------------------------------------|
+| Reguläre Priorisierung         | Einfache Gewichtsmehrheit                                    |
+| Grundrechtssensible Vorlage    | Mindestens 60% Gewichtsanteil UND mindestens 30% Beteiligung |
+| Grundrechtsverletzende Vorlage | Nicht zugelassen (siehe 3.1)                                 |
 
-- Die Grenze zwischen "Grundrecht berührt" und "politische Abwägung" ist nicht immer klar. Ist ein Fahrverbot in der
-  Innenstadt eine Einschränkung der allgemeinen Handlungsfreiheit? Nein, das ist eine normale politische Entscheidung.
-  Ist ein Verbot religiöser Symbole im öffentlichen Raum eine Einschränkung der Religionsfreiheit? Ja.
-- Im Zweifelsfall entscheidet das Redaktionsgremium restriktiv (Vorlage wird nicht zugelassen).
+**Kriterien für "grundrechtssensibel":**
 
-### 3.2 Qualifizierte Mehrheit für sensible Themen
+- Vorlage betrifft erkennbar eine spezifische Bevölkerungsgruppe (religiös, ethnisch, sprachlich, sozial)
+- Vorlage schränkt bestehende Nutzungsrechte öffentlicher Räume ein
+- Vorlage verändert Zugangsbedingungen zu öffentlichen Leistungen
 
-**Prinzip:** Themen, die zwar nicht grundrechtsgesperrt sind, aber Minderheiten überproportional betreffen, erfordern
-eine höhere Schwelle als einfache Priorisierung.
+### 3.3 Minderheitenindikator in der Aggregation (empfohlen)
 
-**Beispiele:**
-
-- Standortentscheidungen, die einzelne Stadtteile belasten (z.B. Müllverbrennungsanlage)
-- Sparmassnahmen, die spezifische Bevölkerungsgruppen treffen (z.B. Kürzung der Jugendhilfe)
-- Infrastrukturentscheidungen mit Verdrängungseffekt (z.B. Luxussanierung eines Quartiers)
+**Prinzip:** Das Aggregationsergebnis macht sichtbar, ob eine Minderheit strukturell überstimmt wird.
 
 **Mechanismus:**
 
-- Das Redaktionsgremium kann eine Vorlage als "minderheitenrelevant" kennzeichnen.
-- Für diese Vorlagen gilt: Das Priorisierungsergebnis wird erst wirksam, wenn mindestens 30% der aktiven Profile in der
-  betroffenen Gruppe das Ergebnis mittragen.
-- "Betroffene Gruppe" wird in der Vorlage definiert (z.B. Bewohner des betroffenen Stadtteils).
+Neben dem Legitimitätsindex (Gesamtgewicht pro Projekt) wird ein Kohärenzindex berechnet:
 
-**Grenzen:**
+```
+Kohärenzindex = 1 - (Varianz der Gewichtsverteilung / Maximalvarianz)
+```
 
-- Die Definition der "betroffenen Gruppe" ist politisch sensibel und kann selbst zum Streitpunkt werden.
-- Der Mechanismus funktioniert auf kommunaler Ebene, wo Betroffenheit räumlich definierbar ist. Auf nationaler Ebene
-  wird die Zuordnung schwieriger.
+**Interpretation:**
 
-### 3.3 Sichtbarkeit von Minderheitspositionen
+- Kohärenzindex nahe 1: Breiter Konsens, die meisten Profile verteilen ihr Gewicht ähnlich.
+- Kohärenzindex nahe 0: Starke Polarisierung, zwei oder mehr Gruppen mit gegensätzlichen Präferenzen.
 
-**Prinzip:** Auch wenn eine Mehrheit entscheidet, bleiben Minderheitspositionen im Aggregationsergebnis sichtbar.
+Ein niedriger Kohärenzindex ist ein Warnsignal: Das Ergebnis spiegelt keine breite Priorisierung wider, sondern einen
+Mehrheits-Minderheits-Konflikt. In diesem Fall sollte die Kommune vor der Umsetzung eine Deliberation (Bürgerrat,
+öffentliche Anhörung) einschalten.
 
-**Mechanismus:**
-
-- Das Aggregationsergebnis zeigt nicht nur die gewinnende Priorisierung, sondern die vollständige Verteilung.
-- Positionen, die weniger als 20% des Gewichts erhalten, werden nicht gelöscht, sondern als "Minderheitsposition"
-  gekennzeichnet.
-- Jede Priorisierungsrunde enthält einen "Dissens-Index": Wie stark weicht die Minderheitsposition von der Mehrheit ab?
-
-**Warum das wichtig ist:**
-
-- In repräsentativer Demokratie verschwinden Minderheitspositionen im Wahlergebnis ("Partei X hat verloren, Ende"). Im
-  lebenden Stimmrecht bleiben sie sichtbar.
-- Ein Bürgermeister sieht nicht nur "65% für Schulneubau", sondern auch "28% für Radwege, 7% für Parkanlage". Das
-  erzeugt politischen Druck, auch Minderheitspositionen zu berücksichtigen.
-- Der Dissens-Index zeigt, ob eine Entscheidung breit getragen wird (niedriger Dissens) oder eine starke Opposition
-  existiert (hoher Dissens). Hoher Dissens ist ein Signal für die Politik, die Entscheidung deliberativ zu begleiten.
+**Wichtig:** Der Kohärenzindex verhindert keine Entscheidung. Er macht Konflikte sichtbar und gibt der Kommune die
+Möglichkeit, informiert zu handeln.
 
 ---
 
-## 4. Verhältnis zur Delegationsstruktur
+## 4. Strukturelle Minderheiten im System
 
-Delegation kann Minderheitenschutz sowohl stärken als auch schwächen:
+### 4.1 Nicht-Teilnehmende als "Minderheit"
 
-**Stärkung:** Minderheiten können gezielt an Vertreter delegieren, die ihre Interessen artikulieren. Eine religiöse
-Minderheit, die 3% der Bevölkerung ausmacht, kann durch konzentrierte Delegation in relevanten Themenbereichen ein
-überproportionales Gewicht erreichen.
+Im lebenden Stimmrecht sind Nicht-Teilnehmende (DORMANT, NEUTRAL) keine Minderheit im politischen Sinne, sie haben sich
+bewusst oder unbewusst aus der Priorisierung zurückgezogen. Ihre Interessen werden nicht durch das System vertreten.
 
-**Schwächung:** Wenn Delegations-Influencer (siehe [[Delegationslimits]]) Mehrheitspositionen verstärken, sinkt das
-relative Gewicht von Minderheiten. Die Delegationslimits (10%-Obergrenze, Kaskadengrenze) begrenzen dieses Risiko.
+Das ist eine bewusste Designentscheidung: Das System bildet den Willen der Aktiven ab, nicht den hypothetischen Willen
+aller. Die Legitimationsschwellen (siehe [[Legitimationsschwelle]]) machen transparent, wie viele Bürger tatsächlich
+beteiligt sind.
 
----
+### 4.2 Digital Ausgeschlossene
 
-## 5. Internationale Vorbilder
+Bürger ohne Internetzugang oder technische Kompetenz sind eine strukturelle Minderheit, die das System systematisch
+unterrepräsentiert. Die Barrierefreiheitsmassnahmen (Bürgeramt-Terminal, gedrucktes Abstimmungsbüchlein,
+siehe [[Identitätsverifizierung]]) reduzieren dieses Problem, lösen es aber nicht vollständig.
 
-| Modell                     | Mechanismus                                                                                      | Anwendbar?                              |
-|----------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------|
-| Deutsches Grundgesetz      | Ewigkeitsklausel (Art. 79 Abs. 3): Menschenwürde, Demokratie, Bundesstaatsprinzip nicht änderbar | Ja: Grundrechtsvorbehalt (3.1)          |
-| Schweizer Bundesverfassung | Doppeltes Mehr (Volk + Kantone) bei Verfassungsänderungen                                        | Teilweise: Qualifizierte Mehrheit (3.2) |
-| EU-Grundrechtecharta       | Grundrechte als Schranke der Gesetzgebung                                                        | Ja: Themensperre                        |
-| Südafrikanische Verfassung | Bill of Rights mit starkem Verfassungsgericht                                                    | Ja: Externe Prüfinstanz                 |
-| vTaiwan / Pol.is           | Bridging-Statements (Aussagen, die gruppenübergreifend Zustimmung finden)                        | Ja: Ergänzung zum Dissens-Index         |
+**Empfehlung:** Im Pilot sollte aktiv erhoben werden, welche Bevölkerungsgruppen nicht teilnehmen, und ob es
+systematische Muster gibt (Alter, Einkommen, Bildung, Migrationshintergrund). Diese Daten sind anonymisiert zu erheben
+und öffentlich zu berichten.
 
----
+### 4.3 Themenspezifische Minderheiten
 
-## 6. Automatische vs. institutionelle Prüfung
-
-**Frage:** Soll der Minderheitenschutz automatisch (algorithmisch) oder institutionell (durch Menschen) umgesetzt
-werden?
-
-**Empfehlung: Institutionell, mit algorithmischer Unterstützung.**
-
-- Die Grundrechtsprüfung erfordert Urteilsvermögen, das ein Algorithmus nicht leisten kann ("Ist diese Vorlage
-  grundrechtsrelevant?" ist eine juristische Frage, keine mathematische).
-- Der Dissens-Index und die Sichtbarkeit von Minderheitspositionen können algorithmisch umgesetzt werden.
-- Die Entscheidung, ob eine qualifizierte Mehrheit nötig ist, trifft das Redaktionsgremium (Menschen).
-- Im Pilot: Das Redaktionsgremium prüft. Bei Skalierung: Ein unabhängiges Verfassungsgremium (vergleichbar mit einer
-  kommunalen Verfassungsbeschwerde).
+In einem System mit themenspezifischer Delegation können Minderheiten in einem Bereich Mehrheiten in einem anderen sein.
+Eine kleine Gruppe, die Radwege hoch priorisiert, kann gleichzeitig Teil einer grossen Gruppe sein, die Schulneubauten
+priorisiert. Die proportionale Priorisierung bildet diese Mehrdimensionalität ab, binäre Abstimmungen nicht.
 
 ---
 
-## 7. Verhältnis zu den Büchern
+## 5. Abgrenzung: Was Minderheitenschutz im lebenden Stimmrecht NICHT ist
 
-Die Bücher adressieren Minderheitenschutz nicht explizit. Band 1 und 2 fokussieren auf die Emanzipation des Einzelnen
-gegenüber dem System, nicht auf den Schutz von Gruppen gegenüber der Mehrheit. Band 3 beschreibt Souveränität als
-individuelles Recht, was implizit Minderheitenschutz enthält, aber nicht operationalisiert. Diese Wiki-Seite schliesst
-die grösste konzeptionelle Lücke der Grundlagentexte.
-
-Die Bücher bleiben abgeschlossene Werke. Neue Erkenntnisse fliessen in das Wiki, nicht zurück in die Bücher.
+- **Kein Vetorecht:** Keine Minderheit kann eine Priorisierung blockieren (ausser über den Grundrechtsvorbehalt, der für
+  alle gilt).
+- **Kein Minderheitenquorum:** Es gibt keine reservierten Stimmanteile für bestimmte Gruppen.
+- **Keine positive Diskriminierung:** Das System bevorzugt keine Gruppe, es schützt vor Grundrechtsverletzungen.
+- **Kein Ersatz für Antidiskriminierungsrecht:** Das AGG und EU-Richtlinien gelten unabhängig vom System.
 
 ---
 
-## 8. Empfehlung für Phase 1
+## 6. Verhältnis zu den Büchern
+
+Minderheitenschutz wird in keinem der vier Grundlagentexte explizit thematisiert. Das ist die auffälligste
+konzeptionelle Lücke. Band 2 (Die souveräne Zivilisation) argumentiert implizit, dass die Persistenz des politischen
+Profils und die Möglichkeit der Profilrücknahme (DORMANT) als Schutz dienen. Das reicht nicht. Ein Bürger, der seine
+Moschee nicht bauen darf, weil 60% der Profile dagegen priorisiert haben, hat nichts von seinem DORMANT-Zustand.
+
+Diese Wiki-Seite schliesst die Lücke mit drei konkreten Mechanismen. Die Bücher bleiben abgeschlossene Werke.
+
+---
+
+## 7. Empfehlung für Phase 1
 
 Für den kommunalen Pilot wird empfohlen:
 
-1. Grundrechtsvorbehalt aktivieren: Das Redaktionsgremium prüft jede Vorlage auf Grundrechtsrelevanz.
-2. Qualifizierte Mehrheit bei minderheitenrelevanten Themen (30%-Schwelle der betroffenen Gruppe).
-3. Vollständige Verteilung im Aggregationsergebnis anzeigen (keine Reduktion auf "Gewinner").
-4. Dissens-Index berechnen und veröffentlichen.
-5. Bei hohem Dissens (>0.5): Empfehlung an die Kommune, eine öffentliche Anhörung durchzuführen.
+1. Grundrechtsvorbehalt als nicht verhandelbare Systemregel implementieren.
+2. Redaktionsgremium um mindestens eine Person mit juristischer Grundrechtskompetenz erweitern (kann externe Beratung
+   sein).
+3. Qualifizierte Mehrheit (60% + 30% Beteiligung) für grundrechtssensible Vorlagen aktivieren.
+4. Kohärenzindex in das Aggregationsergebnis aufnehmen und öffentlich anzeigen.
+5. Bei Kohärenzindex unter 0.3 empfehlen, vor Umsetzung eine öffentliche Anhörung durchzuführen.
+6. Demografische Beteiligungsanalyse (anonymisiert) nach 6 Monaten Pilot erstellen.
 
-**Minimalanforderung:** Ohne Grundrechtsvorbehalt DARF keine Priorisierung stattfinden. Ein System, das jede beliebige
-Frage zur Abstimmung stellt, einschliesslich solcher, die Grundrechte berühren, ist kein Demokratieinstrument, sondern
-ein Populismuskatalysator.
+**Minimalanforderung:** Ohne Grundrechtsvorbehalt DARF keine Priorisierung stattfinden. Ein System, das Grundrechte zur
+Abstimmung stellt, ist kein Demokratieinstrument, sondern ein Risiko.
 
 ---
 
-## 9. Offene Fragen
+## 8. Offene Fragen
 
-- Wer definiert die "betroffene Gruppe" bei der qualifizierten Mehrheit, und wie wird Missbrauch verhindert (
-  strategische Gruppendefinition)?
-- Soll der Dissens-Index eine Empfehlung oder eine Pflicht zur Anhörung auslösen?
-- Wie wird mit intersektionalen Minderheiten umgegangen (Personen, die mehreren Minderheiten angehören)?
-- Ist ein kommunales Verfassungsgremium realistisch, oder reicht die Prüfung durch das Redaktionsgremium?
-- Wie positioniert sich das System zu Minderheiten, die selbst anti-demokratische Ziele verfolgen (Paradoxon der
-  Toleranz)?
+- Wer entscheidet im Zweifelsfall, ob eine Vorlage "grundrechtssensibel" oder "grundrechtsverletzend" ist? Das
+  Redaktionsgremium hat keine Rechtsprechungskompetenz.
+- Soll es ein formales Beschwerdeverfahren geben, wenn eine Minderheit sich durch ein Priorisierungsergebnis
+  diskriminiert fühlt?
+- Wie wird mit dem Spannungsfeld zwischen Meinungsfreiheit und Diskriminierungsschutz umgegangen (z.B. Vorlage "Kein
+  Geld für Gender-Projekte")?
+- Reicht der Kohärenzindex als Warnsystem, oder braucht es ein expliziteres Minderheiten-Monitoring?
 
 ---
 
 *Erstellt: 2026-03-03 | Letzte Änderung: 2026-03-03*
-*Querverweise: [[Aggregationsmodell]], [[Informationsarchitektur]], [[Delegationslimits]], [[Akademische Einordnung]]*
+*Querverweise: [[Aggregationsmodell]], [[Informationsarchitektur]], [[Delegationslimits]], [[Legitimationsschwelle]]*

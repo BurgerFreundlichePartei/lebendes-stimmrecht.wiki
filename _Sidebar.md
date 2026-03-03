@@ -29,6 +29,8 @@
 - [[Delegationslimits]]
 - [[Minderheitenschutz]]
 - [[Legitimationsschwelle und Quorum|Legitimationsschwelle-und-Quorum]]
+- [[Minderheitenschutz]]
+- [[Legitimationsschwelle]]
 - [[Operatives Modell]]
 
 ---

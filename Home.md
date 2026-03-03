@@ -97,8 +97,8 @@ Operative Spezifikationen, die die konzeptionellen Grundlagen in implementierbar
   Wie verhindert wird, dass Delegation Machtkonzentration reproduziert
 - **Minderheitenschutz**
   Wie verhindert wird, dass Mehrheiten systematisch Minderheiten überstimmen
-- **Legitimationsschwelle und Quorum**
-  Ab wann ein Priorisierungsergebnis als Bürgerwille gelten darf
+- **Legitimationsschwelle**
+  Wann ein Priorisierungsergebnis als demokratisch legitimiert gelten darf
 - **Operatives Modell**
   Wer die Infrastruktur betreibt, finanziert und kontrolliert
 

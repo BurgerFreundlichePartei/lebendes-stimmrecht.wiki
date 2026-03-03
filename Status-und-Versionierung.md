@@ -37,7 +37,8 @@ Gesundheit (Grundlagen, Praxis)
 - Nach erfolgreicher Pilotierung kann der Status auf **Referenz** angehoben werden
 
 Seiten in diesem Status: Aggregationsmodell, Identitätsverifizierung, Informationsarchitektur, Delegationslimits,
-Minderheitenschutz, Legitimationsschwelle und Quorum, Operatives Modell, Verwandte Ansätze, Akademische Einordnung
+Minderheitenschutz, Legitimationsschwelle und Quorum, Operatives Modell, Minderheitenschutz, Legitimationsschwelle,
+Verwandte Ansätze, Akademische Einordnung
 
 ---
 
@@ -152,6 +153,8 @@ Nicht als:
 | 2026-03-03           | Neue Seite: Operatives Modell                                                                                                      | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Verwandte Ansätze                                                                                                      | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Akademische Einordnung                                                                                                 | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Minderheitenschutz                                                                                                     | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Legitimationsschwelle                                                                                                  | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Minderheitenschutz                                                                                                     | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Legitimationsschwelle und Quorum                                                                                       | Spezifikation (Entwurf) |
 
