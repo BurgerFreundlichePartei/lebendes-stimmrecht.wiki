@@ -31,6 +31,13 @@
 
 ---
 
+## Einordnung
+
+- [[Verwandte Ansätze|Verwandte-Ansätze]]
+- [[Akademische Einordnung|Akademische-Einordnung]]
+
+---
+
 ## Lebende Gesundheit
 
 - [[Grundlagen|Lebende-Gesundheit-Grundlagen]]

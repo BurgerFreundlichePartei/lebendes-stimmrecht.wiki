@@ -102,7 +102,20 @@ Operative Spezifikationen, die die konzeptionellen Grundlagen in implementierbar
 
 ---
 
-### 4. Lebende Gesundheit (ergänzende Anwendung)
+### 4. Einordnung
+
+Verortung des lebenden Stimmrechts im bestehenden Diskurs und in der akademischen Forschung.
+
+- **Verwandte Ansätze**
+  Abgrenzung zu Liquid Democracy, Decidim, vTaiwan, Quadratic Voting, Bürgerräten
+- **Akademische Einordnung**
+  Theoretische Verortung: Deliberative, epistemische und partizipatorische Demokratietheorie
+
+➡️ Dieser Bereich hat den Status **Spezifikation (Entwurf)** und dient der akademischen Anschlussfähigkeit.
+
+---
+
+### 5. Lebende Gesundheit (ergänzende Anwendung)
 
 Übertragung der Profil- und Zustandslogik auf den persönlichen Lebens-
 und Gesundheitsbereich.

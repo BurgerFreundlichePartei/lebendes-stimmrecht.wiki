@@ -37,7 +37,7 @@ Gesundheit (Grundlagen, Praxis)
 - Nach erfolgreicher Pilotierung kann der Status auf **Referenz** angehoben werden
 
 Seiten in diesem Status: Aggregationsmodell, Identitätsverifizierung, Informationsarchitektur, Delegationslimits,
-Operatives Modell
+Operatives Modell, Verwandte Ansätze, Akademische Einordnung
 
 ---
 
@@ -150,6 +150,8 @@ Nicht als:
 | 2026-03-03           | Neue Seite: Informationsarchitektur                                                                                                | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Delegationslimits                                                                                                      | Spezifikation (Entwurf) |
 | 2026-03-03           | Neue Seite: Operatives Modell                                                                                                      | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Verwandte Ansätze                                                                                                      | Spezifikation (Entwurf) |
+| 2026-03-03           | Neue Seite: Akademische Einordnung                                                                                                 | Spezifikation (Entwurf) |
 
 ---
 
