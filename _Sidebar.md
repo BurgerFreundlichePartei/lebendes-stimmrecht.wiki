@@ -27,6 +27,8 @@
 - [[Identitätsverifizierung]]
 - [[Informationsarchitektur]]
 - [[Delegationslimits]]
+- [[Minderheitenschutz]]
+- [[Legitimationsschwelle und Quorum|Legitimationsschwelle-und-Quorum]]
 - [[Operatives Modell]]
 
 ---
